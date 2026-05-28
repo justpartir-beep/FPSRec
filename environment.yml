@@ -1,0 +1,21 @@
+name: fpsrec-sigir25
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch=2.1.*
+  - pytorch-cuda=11.8
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - networkx
+  - tqdm
+  - pyyaml
+  - matplotlib
+  - seaborn
+  - prettytable
+  - tabulate
+  - pip

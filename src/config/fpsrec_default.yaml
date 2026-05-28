@@ -1,0 +1,78 @@
+defaults:
+  device: cuda:0
+  embedding_dim: 64
+  learning_rate: 0.002
+  weight_decay: 0.0001
+  l2_reg: 0.000001
+  max_epochs: 300
+  patience: 20
+  eval_every: 1
+  n_layers_ui: 3
+  n_layers_social: 2
+  neighbor_sampling_percent: 1.0
+  batch_size: 256
+  eval_batch_users: 128
+  dropout: 0.1
+  feature_range: [0.0, 0.8]
+  gcl_temp: 0.2
+  lambda_inter_gcl: 0.2
+  inter_gcl_batch_size: 2048
+  random_walks: 10
+  walk_length: 20
+  window_size: 5
+  boundary_ratio: 0.2
+  llm_top_k_users: 10
+  llm_top_k_items: 20
+  lambda_social_bpr: 0.3
+  lambda_ui_bpr: 1.0
+  lambda_sim: 0.1
+  lambda_cva: 0.1
+  lambda_social_similarity: 1.0
+  lambda_interaction_similarity: 1.0
+  lambda_kd: 1.0
+  kd_temperature: 1.0
+  aug_view_weight: 0.1
+  train_aug_view_weight: 0.1
+  train_aug_view_weight_start: 0.0
+  aug_warmup_epochs: 0
+  rank_social_weight: 0.0
+  train_rank_social_weight: 0.0
+  train_rank_social_weight_start: 0.0
+  social_rank_warmup_epochs: 0
+  lambda_sim_start: 0.0
+  lambda_cva_start: 0.0
+  sim_warmup_epochs: 0
+  cva_warmup_epochs: 0
+  max_sim_pairs: 50000
+  max_alignment_pairs: 20000
+  social_pair_topk: 32
+  reproducible: true
+  search:
+    embedding_dim: [8, 16, 32, 64, 128]
+    neighbor_sampling_percent: [0.0, 0.2, 0.4, 0.6, 0.8, 1.0]
+    batch_size: [32, 64, 128, 256, 512]
+datasets:
+  Ciao:
+    batch_size: 256
+    embedding_dim: 64
+    neighbor_sampling_percent: 1.0
+  Epinions:
+    batch_size: 2048
+    embedding_dim: 64
+    learning_rate: 0.001
+    neighbor_sampling_percent: 1.0
+    eval_batch_users: 64
+    n_layers_ui: 4
+    n_layers_social: 4
+    lambda_ui_bpr: 2.0
+    aug_view_weight: 0.0
+    train_aug_view_weight: 0.02
+    aug_warmup_epochs: 10
+    lambda_sim: 0.03
+    lambda_cva: 0.02
+    sim_warmup_epochs: 8
+    cva_warmup_epochs: 10
+  Yelp:
+    batch_size: 256
+    embedding_dim: 64
+    neighbor_sampling_percent: 1.0

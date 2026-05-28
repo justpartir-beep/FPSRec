@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.log
+
+ckpts/
+results/
+data
+
+.pytest_cache/
+.mypy_cache/
