@@ -1,6 +1,6 @@
 # FPSRec-main
 
-This directory reproduces `FPSRec: Unleash LLMs Potential in Social Recommendation for Mitigating Fine-grained Popularity Bias`
+This directory reproduces `FPSRec: Mitigating Fine-grained Popularity Bias for Social Recommendation`
 
 ## Preprocess
 
