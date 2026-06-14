@@ -1,4 +1,4 @@
-name: fpsrec-sigir25
+name: fpsrec
 channels:
   - pytorch
   - nvidia
